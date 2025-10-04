@@ -1,0 +1,65 @@
+=== Registro de pruebas prototipo: 5 ===
+
+Caso: caso_1_suma
+  - Operación: Add
+  - Números: 8 y 4
+  - Resultado esperado: 12
+  - Resultado obtenido: 12
+  - Estado: Éxito ✅
+
+Caso: caso_2_division_cero
+  - Operación: Divide
+  - Números: 8 y 4
+  - Resultado esperado: Infinity
+  - Resultado obtenido: 12
+  - Estado: Fallo ❌
+
+Caso: caso_3_caracter_invalido
+  - Operación: Add
+  - Números: 8 y 4
+  - Resultado esperado: NaN
+  - Resultado obtenido: 
+  - Estado: Fallo ❌
+
+Caso: caso_4_concatenar
+  - Operación: Concatenate
+  - Números: 8 y 4
+  - Resultado esperado: 84
+  - Resultado obtenido: 12
+  - Estado: Fallo ❌
+
+Caso: caso_5_negativos
+  - Operación: Subtract
+  - Números: 8 y 4
+  - Resultado esperado: -12
+  - Resultado obtenido: 12
+  - Estado: Fallo ❌
+
+Caso: caso_6_decimales_con_integer
+  - Operación: Add
+  - Números: 8 y 4
+  - Resultado esperado: 12
+  - Resultado obtenido: 12
+  - Estado: Éxito ✅
+
+Caso: caso_7_decimales_sin_integer
+  - Operación: Multiply
+  - Números: 8 y 4
+  - Resultado esperado: 32
+  - Resultado obtenido: 12
+  - Estado: Fallo ❌
+
+Caso: caso_8_overflow
+  - Operación: Multiply
+  - Números: 8 y 4
+  - Resultado esperado: Overflow
+  - Resultado obtenido: 
+  - Estado: Fallo ❌
+
+Caso: caso_9_vacios
+  - Operación: Add
+  - Números: 8 y 4
+  - Resultado esperado: NaN
+  - Resultado obtenido: 12
+  - Estado: Fallo ❌
+
